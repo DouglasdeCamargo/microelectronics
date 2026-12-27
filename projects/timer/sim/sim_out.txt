@@ -1,0 +1,42 @@
+at 121800 ns: Note: OK: iniciar/pausar antes de selecionar ignorados -> displays =  ERI (/tb_timer/).
+at 123580 ns: Note: OK: 1o aperto (com repique) = 10 min -> displays = 1000 (/tb_timer/).
+at 125180 ns: Note: OK: 2o aperto = 15 min -> displays = 1500 (/tb_timer/).
+at 126780 ns: Note: OK: 3o aperto = 20 min -> displays = 2000 (/tb_timer/).
+at 128380 ns: Note: OK: 4o aperto = 30 min -> displays = 3000 (/tb_timer/).
+at 129980 ns: Note: OK: 5o aperto = 40 min -> displays = 4000 (/tb_timer/).
+at 131580 ns: Note: OK: 6o aperto = 50 min -> displays = 5000 (/tb_timer/).
+at 133180 ns: Note: OK: 7o aperto = 60 min -> displays = 6000 (/tb_timer/).
+at 134780 ns: Note: OK: 8o aperto volta para 10 min -> displays = 1000 (/tb_timer/).
+at 259260 ns: Note: OK: apos ~3 s de contagem -> displays = 0957 (/tb_timer/).
+at 261660 ns: Note: OK: sel_tempo e iniciar ignorados na contagem -> displays = 0957 (/tb_timer/).
+at 672860 ns: Note: OK: pausado por 10 s: valor congelado -> displays = 0957 (/tb_timer/).
+at 756380 ns: Note: OK: retomado: contagem continua de onde parou -> displays = 0955 (/tb_timer/).
+at 20207290 ns(2): Note: Chegou a 02:00 em 20207290000 ps (/tb_timer/).
+at 20351450 ns: Note: OK: alerta: 01:57 -> displays = 0157 (/tb_timer/).
+at 20557850 ns: Note: OK: pausa no alerta -> displays = 0157 (/tb_timer/).
+at 25328550 ns(4): Note: 00:00 alcancado em 25328550000 ps -> rolando TEMPO ESGOTADO (/tb_timer/).
+at 25343910 ns: Note: Rolamento em andamento: G0TA (/tb_timer/).
+at 25486350 ns: Note: Apos reset:   PR (/tb_timer/).
+at 25488750 ns: Note: OK: nova selecao: 15 min -> displays = 1500 (/tb_timer/).
+at 25695150 ns: Note: OK: 15:00 - 5 s -> displays = 1455 (/tb_timer/).
+at 25701350 ns: Note: Reset no meio da contagem -> displays: PR0J (/tb_timer/).
+at 25701350 ns: Note: FIM DA SIMULACAO (/tb_timer/).
+
+at 38010 ns(2): Note: hsync: largura = 120 ciclos, periodo = 1040 ciclos (esperado 120 e 1040) (/tb_vga/).
+at 12475290 ns(1): Note: Quadro gravado: quadro_2.ppm (/tb_vga/).
+at 27102490 ns(2): Note: vsync: largura = 6240 ciclos (6 linhas), periodo = 666 linhas (esperado 6 e 666) (/tb_vga/).
+at 38010 ns(2): Note: hsync: largura = 120 ciclos, periodo = 1040 ciclos (esperado 120 e 1040) (/tb_vga/).
+at 12475290 ns(1): Note: Quadro gravado: quadro_4.ppm (/tb_vga/).
+at 27102490 ns(2): Note: vsync: largura = 6240 ciclos (6 linhas), periodo = 666 linhas (esperado 6 e 666) (/tb_vga/).
+at 38010 ns(2): Note: hsync: largura = 120 ciclos, periodo = 1040 ciclos (esperado 120 e 1040) (/tb_vga/).
+at 12475290 ns(1): Note: Quadro gravado: quadro_3.ppm (/tb_vga/).
+at 27102490 ns(2): Note: vsync: largura = 6240 ciclos (6 linhas), periodo = 666 linhas (esperado 6 e 666) (/tb_vga/).
+at 38010 ns(2): Note: hsync: largura = 120 ciclos, periodo = 1040 ciclos (esperado 120 e 1040) (/tb_vga/).
+at 12475290 ns(1): Note: Quadro gravado: quadro_1.ppm (/tb_vga/).
+at 27102490 ns(2): Note: vsync: largura = 6240 ciclos (6 linhas), periodo = 666 linhas (esperado 6 e 666) (/tb_vga/).
+at 38010 ns(2): Note: hsync: largura = 120 ciclos, periodo = 1040 ciclos (esperado 120 e 1040) (/tb_vga/).
+at 12475290 ns(1): Note: Quadro gravado: quadro_5.ppm (/tb_vga/).
+at 27102490 ns(2): Note: vsync: largura = 6240 ciclos (6 linhas), periodo = 666 linhas (esperado 6 e 666) (/tb_vga/).
+at 38010 ns(2): Note: hsync: largura = 120 ciclos, periodo = 1040 ciclos (esperado 120 e 1040) (/tb_vga/).
+at 12475290 ns(1): Note: Quadro gravado: quadro_0.ppm (/tb_vga/).
+at 27102490 ns(2): Note: vsync: largura = 6240 ciclos (6 linhas), periodo = 666 linhas (esperado 6 e 666) (/tb_vga/).

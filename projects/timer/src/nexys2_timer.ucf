@@ -1,0 +1,47 @@
+## =====================================================================
+## Nexys 2 (Spartan-3E) - Projeto Aplicativo: Timer
+## Todos os pinos abaixo sao iguais nas versoes 500K e 1200K do kit.
+## =====================================================================
+
+## Clock de 50 MHz
+NET "clk" LOC = "B8";
+NET "clk" TNM_NET = "sys_clk";
+TIMESPEC "TS_sys_clk" = PERIOD "sys_clk" 20 ns HIGH 50%;
+
+## Botoes
+NET "btn_sel" LOC = "B18";   # BTN0 - sel_tempo
+NET "btn_ini" LOC = "D18";   # BTN1 - iniciar
+NET "btn_pau" LOC = "E18";   # BTN2 - pausar
+NET "btn_rst" LOC = "H13";   # BTN3 - reset
+
+## Displays de 7 segmentos (ativos em '0')
+NET "seg<0>" LOC = "L18";    # CA
+NET "seg<1>" LOC = "F18";    # CB
+NET "seg<2>" LOC = "D17";    # CC
+NET "seg<3>" LOC = "D16";    # CD
+NET "seg<4>" LOC = "G14";    # CE
+NET "seg<5>" LOC = "J17";    # CF
+NET "seg<6>" LOC = "H14";    # CG
+NET "dp"     LOC = "C17";    # DP
+NET "an<0>"  LOC = "F17";    # AN0 (display da direita)
+NET "an<1>"  LOC = "H17";    # AN1
+NET "an<2>"  LOC = "C18";    # AN2
+NET "an<3>"  LOC = "F15";    # AN3 (display da esquerda)
+
+## LEDs (LD4..LD7 mudam de pino entre 500K e 1200K, por isso nao sao usados)
+NET "led<0>" LOC = "J14";    # LD0 - pisca nos 2 ultimos minutos
+NET "led<1>" LOC = "J15";    # LD1 - pausado
+NET "led<2>" LOC = "K15";    # LD2 - contando
+NET "led<3>" LOC = "K14";    # LD3 - tempo esgotado
+
+## VGA (3 bits R, 3 bits G, 2 bits B)
+NET "vga_r<0>" LOC = "R9";
+NET "vga_r<1>" LOC = "T8";
+NET "vga_r<2>" LOC = "R8";
+NET "vga_g<0>" LOC = "N8";
+NET "vga_g<1>" LOC = "P8";
+NET "vga_g<2>" LOC = "P6";
+NET "vga_b<0>" LOC = "U5";
+NET "vga_b<1>" LOC = "U4";
+NET "hsync"    LOC = "T4";
+NET "vsync"    LOC = "U3";
