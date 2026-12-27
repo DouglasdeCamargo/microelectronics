@@ -1,0 +1,19 @@
+##############################################################################
+# Nexys 2 - LAB 5 / Projeto 1 - Maquina de venda de cafe
+#   clk -> oscilador 50 MHz   rst -> SW0   sel -> SW1
+#   nota1 -> BTN0             nota2 -> BTN1
+#   pronto -> LD0             troco -> LD1
+##############################################################################
+
+NET "clk"    LOC = "B8";    # oscilador de 50 MHz
+NET "clk"    TNM_NET = "clk";
+TIMESPEC "TS_clk" = PERIOD "clk" 20 ns HIGH 50%;
+
+NET "rst"    LOC = "G18";   # SW0
+NET "sel"    LOC = "H18";   # SW1
+
+NET "nota1"  LOC = "B18";   # BTN0 - nota de R$ 1
+NET "nota2"  LOC = "D18";   # BTN1 - nota de R$ 2
+
+NET "pronto" LOC = "J14";   # LD0
+NET "troco"  LOC = "J15";   # LD1
