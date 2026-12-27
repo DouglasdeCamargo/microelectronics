@@ -64,6 +64,22 @@ Splitting them matters: in the top level the digits are multiplexed, so the wave
 shows one changing bus rather than four values. Probing the counter on its own is what
 makes the BCD digits directly readable.
 
+## Results
+
+**RTL schematic** — the structural top level with its two components, and the inside of the
+counter as synthesised by ISE:
+
+![Top-level RTL](images/rtl_top.png)
+
+![Counter RTL detail](images/rtl_detalhe.png)
+
+**Simulation** — `temporizador_simu`, with the BCD digits readable directly, and
+`relogio_simu`, with the anode scan and the multiplexed segment bus:
+
+![temporizador simulation](images/sim_temporizador.png)
+
+![relogio simulation](images/sim_relogio.png)
+
 ## Board mapping (Nexys 2)
 
 | Signal | Pin |
